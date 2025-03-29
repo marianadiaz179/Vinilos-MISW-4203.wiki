@@ -1,1 +1,1 @@
-#  Sprint 1
+#  Diseño y arquitectura 
