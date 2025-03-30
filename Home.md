@@ -12,6 +12,11 @@ En la sección de páginas (a la derecha), encontrarán todas las actividades or
 
 # Contrato
 
+## Franjas de Reunion
+
+Lunes: 8:00 PM - 9:00 PM
+Sabados: 2:00 PM - 3:00 PM
+
 ## Acuerdos:
 
 1. Comunicación clara y oportuna: Comunicar con anticipación 
