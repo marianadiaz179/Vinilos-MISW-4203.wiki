@@ -39,3 +39,16 @@
 <img width="645" alt="image" src="https://github.com/user-attachments/assets/922fed91-c9f8-45f7-841b-4ebe84881682" />
 
 [Figma Link](https://www.figma.com/design/Ingb0pMT0r6ep5E3l9z2KB/Moviles-MISW4203?node-id=0-1&t=AfBgQZ1vu0FOnQXR-1)
+
+
+# Bitácora Semana 1
+
+Durante esta semana, nuestro equipo se puso en marcha para organizar el proyecto. Todo comenzó con una conversación en el chat grupal, en la que Ángel preguntó a qué hora y de qué forma nos reuniríamos para abordar las tareas de la semana. Entre propuestas, se sugirió tanto hacer reuniones como dividir el trabajo de forma independiente, lo que nos permitió ver que cada uno estaba dispuesto a colaborar de la manera que mejor se adaptara a nuestras necesidades. Pablo y Diego propusieron dividir las tareas y, en caso de requerirlo, realizar una reunión el sábado para afinar detalles y asegurarnos de no dejar todo para último momento. 
+ 
+Respecto a las herramientas, Ángel se ofreció a crear el repositorio del proyecto, y poco después Pablo se encargó de configurarlo siguiendo el modelo Gitflow: se definió que la rama “main” serviría para las entregas finales, “developer” para integrar los cambios y las ramas “feature/xxx” para el desarrollo de nuevas funcionalidades. Se recolectaron los usuarios de GitHub de todos para poder invitar a cada integrante al repositorio. 
+
+En el aspecto del diseño, Ángel compartió un diseño que encontró en Dribbble, en el que se inspiró para proponer un estilo sencillo y funcional para la aplicación, eliminando la vista de reproducción y enfocándose en el home y una lista de secciones. Se debatió la mejor opción para la navegación, considerando la posibilidad de incluir una barra de navegación típica de Android o un botón de retroceso en la esquina superior. Durante la discusión, se resaltó la experiencia de cada uno en áreas distintas: Ángel aportó su conocimiento en desarrollo nativo para iOS, mientras que Mariana destacó su experiencia trabajando con Flutter, lo que generó un ambiente de apoyo mutuo ante los desafíos que pudieran surgir en el desarrollo móvil. 
+
+Por otro lado, Mariana adelantó trabajo en Figma, creando el diseño inicial y configurando tareas en la wiki del proyecto. Así se definieron las historias de usuario y se generó un product backlog para la planificación de los sprints. Dado el avance fluido de las actividades, se descartó la reunión propuesta para el Sábado y se planteó que para esta semana se documentaran todos los avances realizados mediante una bitácora. Diego se ofreció a encargarse de esta bitácora, garantizando que toda la evidencia de nuestro trabajo quedara registrada. 
+
+También se compartieron los enlaces esenciales para el seguimiento del proyecto, como el repositorio público en GitHub, la wiki y el proyecto en GitHub Projects, asegurando que todos tuviéramos acceso y pudiéramos colaborar de manera efectiva y finalmente Diego dio el cierre al seguimiento de las actividades y finalizó la bitácora. La próxima reunión quedó planteada para el Lunes a las 8 pm según se definió dentro del contrato.
