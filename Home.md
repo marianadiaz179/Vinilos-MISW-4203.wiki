@@ -12,10 +12,10 @@ En la sección de páginas (a la derecha), encontrarán todas las actividades or
 
 # Contrato
 
-## Franjas de Reunion
+## Franjas de Reunión
 
 Lunes: 8:00 PM - 9:00 PM
-Sabados: 2:00 PM - 3:00 PM
+Sábados: 2:00 PM - 3:00 PM
 
 ## Acuerdos:
 
@@ -47,7 +47,7 @@ PM.
 * La reunión se realizará por medio de huddle de Slack.
 * Se designará un líder de equipo por semana que será el 
 encargado de revisar y realizar las entregas, este mismo será el 
-encargado de liderar las reunines.
+encargado de liderar las reuniones.
 * En caso de que algún miembro del equipo tenga un bloqueante o 
 requiera apoyo se agendarán reuniones extraordinarias para 
 realizar pair programming y solucionar el bloqueante
