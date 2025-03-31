@@ -54,3 +54,8 @@ realizar pair programming y solucionar el bloqueante
 * Las reuniones de pair programming se agendarán dependiendo la
 disponibilidad de los miembros de los miembros.
 * Se utilizará GitFlow y Kanban para manejar el repositorio y trabajo en equipo
+
+
+## Evidencia
+
+[Bitácora Inception](https://github.com/PabloArrietaL/Vinilos-MISW-4203/wiki/Inception#bit%C3%A1cora-semana-1)
