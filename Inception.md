@@ -36,7 +36,18 @@
 
 # Diseño UI - Prototype
 
-<img width="645" alt="image" src="https://github.com/user-attachments/assets/922fed91-c9f8-45f7-841b-4ebe84881682" />
+<img width="758" alt="image" src="https://github.com/user-attachments/assets/f8058ad3-694e-4ba6-b71b-7405af0dccf2" />
+
+En el Figma cada una de las pantallas ha sido nombrada de tal forma que se relaciona con la HU que será implementada en cada una de ellas, sin embargo, a continuación se encuentra una tabla representativa de cada HU.
+
+|[HU001](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166272&issue=PabloArrietaL%7CVinilos-MISW-4203%7C1) | [HU002](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166283&issue=PabloArrietaL%7CVinilos-MISW-4203%7C2) | [HU003](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166288&issue=PabloArrietaL%7CVinilos-MISW-4203%7C3) | [HU004](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166298&issue=PabloArrietaL%7CVinilos-MISW-4203%7C4) | [HU005](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166304&issue=PabloArrietaL%7CVinilos-MISW-4203%7C5) |
+|------------|---------|-------------|------------|------------|
+|<img width="246" alt="image" src="https://github.com/user-attachments/assets/4738787e-eb2e-4071-877f-e8ab60da30a5" /> | <img width="208" alt="image" src="https://github.com/user-attachments/assets/0302a362-7fad-46bb-80fb-e99489975f5e" /> |<img width="215" alt="image" src="https://github.com/user-attachments/assets/b9c4e6c4-a711-46ee-b357-083e3824268f" />| <img width="224" alt="image" src="https://github.com/user-attachments/assets/08c05292-ff07-406d-85c1-c6084b128cc0" /> | <img width="220" alt="image" src="https://github.com/user-attachments/assets/7c30ee66-8709-4fb5-b1c7-f01bbc8c24fd" />| 
+
+
+|[HU006](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166315&issue=PabloArrietaL%7CVinilos-MISW-4203%7C6) | [HU007](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166323&issue=PabloArrietaL%7CVinilos-MISW-4203%7C7) | [HU008](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166333&issue=PabloArrietaL%7CVinilos-MISW-4203%7C8) |
+|------------|---------|-------------|
+| <img width="218" alt="image" src="https://github.com/user-attachments/assets/de1472f1-4e2e-41e4-844a-2dd3faf01288" /> | <img width="216" alt="image" src="https://github.com/user-attachments/assets/0daabd2d-d7d5-4f3f-b183-21b39e8739b7" /> | <img width="215" alt="image" src="https://github.com/user-attachments/assets/f8d8c900-3677-4a79-b5a2-c0b99886bb8b" /> |
 
 [Figma Link](https://www.figma.com/design/Ingb0pMT0r6ep5E3l9z2KB/Moviles-MISW4203?node-id=0-1&t=AfBgQZ1vu0FOnQXR-1)
 
