@@ -59,4 +59,5 @@ disponibilidad de los miembros de los miembros.
 ## Evidencia:
 
 [Bitácora Inception](https://github.com/PabloArrietaL/Vinilos-MISW-4203/wiki/Inception#bit%C3%A1cora-semana-1)
+
 [Bitácora Semana 2](https://github.com/marianadiaz179/Vinilos-MISW-4203/wiki/Sprint-1#bit%C3%A1cora-semana-2)
