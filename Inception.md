@@ -6,10 +6,7 @@
 | [HU002](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166283&issue=PabloArrietaL%7CVinilos-MISW-4203%7C2) | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un album para ampliar la información sobre él | 3 | [Issue HU002-1](https://github.com/PabloArrietaL/Vinilos-MISW-4203/issues/12) - Diego Acosta , [Issue HU002-2](https://github.com/PabloArrietaL/Vinilos-MISW-4203/issues/13)- Diego Acosta , [Issue HU002-3](https://github.com/PabloArrietaL/Vinilos-MISW-4203/issues/14)- Diego Acosta |
 | [HU003](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166288&issue=PabloArrietaL%7CVinilos-MISW-4203%7C3) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de los artistas para escoger lo que mas me interesan | 2 | [Issue HU003-1](https://github.com/PabloArrietaL/Vinilos-MISW-4203/issues/15) - Ángel Tejedor , [Issue HU003-2](https://github.com/PabloArrietaL/Vinilos-MISW-4203/issues/16) - Ángel Tejedor , [Issue HU003-3](https://github.com/PabloArrietaL/Vinilos-MISW-4203/issues/17) - Ángel Tejedor |
 | [HU004](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166298&issue=PabloArrietaL%7CVinilos-MISW-4203%7C4) | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre el | 3 | [Issue HU004-1](https://github.com/PabloArrietaL/Vinilos-MISW-4203/issues/17) - Mariana Díaz , [Issue HU004-2](https://github.com/PabloArrietaL/Vinilos-MISW-4203/issues/18) - Mariana Díaz, [Issue HU004-3](https://github.com/PabloArrietaL/Vinilos-MISW-4203/issues/19) - Mariana Díaz |
-| [HU005](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166304&issue=PabloArrietaL%7CVinilos-MISW-4203%7C5) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que me interese | 2 | [Issue HU005-1](https://github.com/PabloArrietaL/Vinilos-MISW-4203/issues/20) - Diego Acosta , [Issue HU005-2](https://github.com/PabloArrietaL/Vinilos-MISW-4203/issues/21) - Diego Acosta , [Issue HU005-3](https://github.com/PabloArrietaL/Vinilos-MISW-4203/issues/22)- Diego Acosta |
-| [HU006](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166315&issue=PabloArrietaL%7CVinilos-MISW-4203%7C6) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gestos musicales | 3 | [Issue HU006-1](https://github.com/PabloArrietaL/Vinilos-MISW-4203/issues/23)- Ángel Tejedor , [Issue HU006-2](https://github.com/PabloArrietaL/Vinilos-MISW-4203/issues/24) - Ángel Tejedor , [Issue HU006-3](https://github.com/PabloArrietaL/Vinilos-MISW-4203/issues/25) - Ángel Tejedor |
-| [HU007](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166323&issue=PabloArrietaL%7CVinilos-MISW-4203%7C7) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado | 4 | [Issue HU007-1](https://github.com/PabloArrietaL/Vinilos-MISW-4203/issues/26) - Ángel Tejedor , [Issue HU007-2](https://github.com/PabloArrietaL/Vinilos-MISW-4203/issues/27) - Ángel Tejedor, [Issue HU007-3](https://github.com/PabloArrietaL/Vinilos-MISW-4203/issues/28) - Mariana Díaz |
-| [HU008](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166333&issue=PabloArrietaL%7CVinilos-MISW-4203%7C8) | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un album para actualizar el catalogo | 4 | [Issue HU008-1](https://github.com/PabloArrietaL/Vinilos-MISW-4203/issues/29) - Mariana Díaz , [Issue HU008-2](https://github.com/PabloArrietaL/Vinilos-MISW-4203/issues/30) - Diego Acosta , [Issue HU008-3](https://github.com/PabloArrietaL/Vinilos-MISW-4203/issues/31) - Diego Acosta|
+
 
 # Diseño UI - Wireframe
 
@@ -19,19 +16,14 @@
 |![image](https://github.com/user-attachments/assets/3570dabd-0732-4dc6-8aa0-9594c8b63da6)|
 
 
-| Álbumes |Detalle álbum|Agregar álbum|Agregar track a álbum|
-|---------|---------|----------|------|
-|![image](https://github.com/user-attachments/assets/f52e73ed-4579-45be-a1ac-a11259afdf92)|![image](https://github.com/user-attachments/assets/cedf4c89-9190-4ae6-bd9e-7e5cd36a7568)|![image](https://github.com/user-attachments/assets/fbd348f4-96f7-4b5b-9ec4-685fd951a6cb)|![image](https://github.com/user-attachments/assets/9c33fc5e-cb47-4a19-948c-b546f5c96206)|
+| Álbumes |Detalle álbum|
+|---------|---------|
+|![image](https://github.com/user-attachments/assets/f52e73ed-4579-45be-a1ac-a11259afdf92)|![image](https://github.com/user-attachments/assets/cedf4c89-9190-4ae6-bd9e-7e5cd36a7568)|
 
 
 |Artistas|Detalle artista|
 |--------|---------------|
 |![image](https://github.com/user-attachments/assets/7cb2c1ac-05d2-4ede-a5d1-3e0ea308731e)|![image](https://github.com/user-attachments/assets/a0d67d40-4db1-47d7-93d3-e029223cb3e7)|
-
-
-|Coleccionista|Detalle coleccionista|
-|--------|---------------|
-|![image](https://github.com/user-attachments/assets/a0a1e88e-0741-4728-9c6f-e43b44f7fa98)|![image](https://github.com/user-attachments/assets/e5bb57a1-56b4-45f5-9797-9f3097b57ef0)|
 
 
 # Diseño UI - Prototype
@@ -40,14 +32,9 @@
 
 En el Figma cada una de las pantallas ha sido nombrada de tal forma que se relaciona con la HU que será implementada en cada una de ellas, sin embargo, a continuación se encuentra una tabla representativa de cada HU.
 
-|[HU001](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166272&issue=PabloArrietaL%7CVinilos-MISW-4203%7C1) | [HU002](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166283&issue=PabloArrietaL%7CVinilos-MISW-4203%7C2) | [HU003](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166288&issue=PabloArrietaL%7CVinilos-MISW-4203%7C3) | [HU004](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166298&issue=PabloArrietaL%7CVinilos-MISW-4203%7C4) | [HU005](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166304&issue=PabloArrietaL%7CVinilos-MISW-4203%7C5) |
-|------------|---------|-------------|------------|------------|
-|<img width="246" alt="image" src="https://github.com/user-attachments/assets/4738787e-eb2e-4071-877f-e8ab60da30a5" /> | <img width="208" alt="image" src="https://github.com/user-attachments/assets/0302a362-7fad-46bb-80fb-e99489975f5e" /> |<img width="215" alt="image" src="https://github.com/user-attachments/assets/b9c4e6c4-a711-46ee-b357-083e3824268f" />| <img width="224" alt="image" src="https://github.com/user-attachments/assets/08c05292-ff07-406d-85c1-c6084b128cc0" /> | <img width="220" alt="image" src="https://github.com/user-attachments/assets/7c30ee66-8709-4fb5-b1c7-f01bbc8c24fd" />| 
-
-
-|[HU006](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166315&issue=PabloArrietaL%7CVinilos-MISW-4203%7C6) | [HU007](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166323&issue=PabloArrietaL%7CVinilos-MISW-4203%7C7) | [HU008](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166333&issue=PabloArrietaL%7CVinilos-MISW-4203%7C8) |
-|------------|---------|-------------|
-| <img width="218" alt="image" src="https://github.com/user-attachments/assets/de1472f1-4e2e-41e4-844a-2dd3faf01288" /> | <img width="216" alt="image" src="https://github.com/user-attachments/assets/0daabd2d-d7d5-4f3f-b183-21b39e8739b7" /> | <img width="215" alt="image" src="https://github.com/user-attachments/assets/f8d8c900-3677-4a79-b5a2-c0b99886bb8b" /> |
+|[HU001](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166272&issue=PabloArrietaL%7CVinilos-MISW-4203%7C1) | [HU002](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166283&issue=PabloArrietaL%7CVinilos-MISW-4203%7C2) | [HU003](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166288&issue=PabloArrietaL%7CVinilos-MISW-4203%7C3) | [HU004](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166298&issue=PabloArrietaL%7CVinilos-MISW-4203%7C4) |
+|------------|---------|-------------|------------|
+|<img width="246" alt="image" src="https://github.com/user-attachments/assets/4738787e-eb2e-4071-877f-e8ab60da30a5" /> | <img width="208" alt="image" src="https://github.com/user-attachments/assets/0302a362-7fad-46bb-80fb-e99489975f5e" /> |<img width="215" alt="image" src="https://github.com/user-attachments/assets/b9c4e6c4-a711-46ee-b357-083e3824268f" />| <img width="224" alt="image" src="https://github.com/user-attachments/assets/08c05292-ff07-406d-85c1-c6084b128cc0" /> |
 
 [Figma Link](https://www.figma.com/design/Ingb0pMT0r6ep5E3l9z2KB/Moviles-MISW4203?node-id=0-1&t=AfBgQZ1vu0FOnQXR-1)
 
