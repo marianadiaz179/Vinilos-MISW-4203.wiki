@@ -76,3 +76,11 @@ Luego se recibió la retroalimentación de la PQRS que había levantado el grupo
 También el compañero Pablo manifestó que, luego de evaluar detenidamente su carga académica en contraste con sus deberes laborales y personales, consideraba que lo mejor era retirar el curso. Así que Mariana le planteó la inquietud a la monitora Laura de que dado que uno de sus compañeros planeaba retirar la materia, cómo se ajustaría la carga de trabajo en ese caso. La monitora pidió confirmar quién sería el integrante que se retiraría y el número del grupo. Diego confirmó que eran del Grupo 13, y Pablo confirmó que ya había hecho efectivo el retiro del curso, agradecimos el apoyo brindado durante estas dos primeras semanas y manifestamos quedar en contacto. Luego Mariana consultó si, con un integrante menos, debían entregar las mismas 8 historias de usuario o si la entrega sería proporcional. Laura respondió que, al ser un grupo reducido a tres integrantes, la cantidad de historias se ajustaría a seis.
 
 Posteriormente, el equipo continuó organizando las reuniones para la evidencia de la semana y revisando las asignaciones, con Mariana encargándose de verificar que todo estuviera completo y Diego dándole un último vistazo y colaborando en la redacción de la bitácora.
+
+# Retrospectiva
+
+![Retrospectiva - G13](https://github.com/user-attachments/assets/710b7937-4859-421c-9b07-df8a12cdb190)
+
+https://miro.com/welcomeonboard/UUxIQWE4R2xncUdPajJ6TkxXbVd5eURzYmtaMVBpNEZSK05wK1FEdnVFT2wvSUNWaGFCb0cxOVBBMFdPVFhhU3EweWhSRGM5dnYwckZOeHdhT2VxeFZSUGdnMTBmMTRHUDVPRjQrVjYxQmJJUmVLUXE1K1Y0czBPdkJINSt1Mkh3VHhHVHd5UWtSM1BidUtUYmxycDRnPT0hdjE=?share_link_id=626128056752
+
+Durante la fase de inception, nuestro equipo reflexionó sobre los aciertos y desafíos enfrentados al iniciar el proyecto “Vinilos”. Identificamos que la comunicación constante, la buena disposición y la claridad en la elección del enfoque del proyecto fueron puntos fuertes. Sin embargo, también notamos oportunidades de mejora en la planificación de tiempos y en la documentación de acuerdos. Esta retrospectiva nos permitió proponer ajustes concretos para mejorar la colaboración, organización y eficiencia en las próximas iteraciones.
