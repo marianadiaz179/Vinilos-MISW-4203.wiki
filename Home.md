@@ -5,10 +5,8 @@ En la sección de páginas (a la derecha), encontrarán todas las actividades or
 
 # Integrantes: 
 
-- Pablo Arrieta - p.arrieta@uniandes.edu.co
 - Mariana Diaz - m.diaza2@uniandes.edu.co
 - Diego Acosta - d.acostao@uniandes.edu.co
-- Angel Tejedor – a.tejedor@uniandes.edu.co
 
 # Contrato
 
@@ -58,6 +56,6 @@ disponibilidad de los miembros de los miembros.
 
 ## Evidencia:
 
-[Bitácora Inception](https://github.com/PabloArrietaL/Vinilos-MISW-4203/wiki/Inception#bit%C3%A1cora-semana-1)
+[Bitácora Semana 1](https://github.com/PabloArrietaL/Vinilos-MISW-4203/wiki/Inception#bit%C3%A1cora-semana-1)
 
 [Bitácora Semana 2](https://github.com/marianadiaz179/Vinilos-MISW-4203/wiki/Sprint-1#bit%C3%A1cora-semana-2)
