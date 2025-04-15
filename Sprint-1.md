@@ -1,4 +1,13 @@
-#  Diseño y arquitectura 
+# Bitácora Semana 3
 
-La bitacora 2 se movió a la sección de Inception porque hubo una confusión, por favor redirigirse a este link
-https://github.com/marianadiaz179/Vinilos-MISW-4203/wiki/Inception#bit%C3%A1cora-semana-2
+Durante la segunda semana, el equipo de trabajo, conformado únicamente por Diego y Mariana, se centró en la revisión de la entrega del Sprint 1, para lo cual se revisaron los requerimientos y se ajustaron las tareas conforme a la nueva distribución de trabajo.
+
+En paralelo, se llevó a cabo una retropectiva en la que ambos miembros del equipo discutieron los avances y desafíos enfrentados durante la semana. Se plantearon acciones para mejorar la colaboración y optimizar el uso del tiempo, dado que ahora el equipo está conformado solo por dos personas. Durante la retrospectiva, se acordó ajustar el backlog del proyecto para reflejar esta nueva situación, reduciendo la carga de trabajo en las próximas semanas y reordenando las tareas en función de las prioridades actuales.
+
+Diego asumió la responsabilidad de comenzar con la implementación del patrón MVVM (Model-View-ViewModel), específicamente para abordar la HU001 (Historia de Usuario 1), que está relacionada con la carga y presentación del catálogo de álbumes. En este sentido, Diego comenzó a trabajar en la estructura del proyecto y en la integración del backend para asegurar que los datos del catálogo se obtengan y presenten correctamente, sin afectar la experiencia del usuario.
+
+Por otro lado, Mariana se encargó de trabajar en la estrategia de pruebas para validar las funcionalidades de la aplicación, especialmente la navegación por el catálogo y la consistencia visual de la presentación de los álbumes. Además, Mariana dedicó tiempo a la documentación de la solución propuesta para Vinilos, detallando los pasos que se seguirán para implementar la funcionalidad, así como la elección de las herramientas de pruebas. Mariana también comenzó a trabajar en la planificación de las pruebas automatizadas, identificando los flujos críticos y preparando el entorno para la implementación con Espresso.
+
+El ambiente de trabajo fue dinámico y orientado a la mejora continua. Se logró mantener una comunicación efectiva entre los miembros del equipo, y todos los avances fueron documentados adecuadamente. Al final de la semana, se dejó preparado el terreno para la próxima fase, donde se dará seguimiento tanto a la implementación del MVVM como a las pruebas automatizadas que se realizarán la próxima semana.
+
+La próxima reunión se fijó para el lunes, en la que se actualizarán los avances y se planificarán las siguientes tareas del proyecto.
