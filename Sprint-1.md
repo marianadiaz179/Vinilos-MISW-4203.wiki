@@ -1,3 +1,14 @@
+# Diagramas de Arquitectura
+
+| Componentes | Contexto  | Paquetes | Dominio |
+|----------|---------|----------|---------
+|![Modelo_Componentes_Vinilos drawio](https://github.com/user-attachments/assets/b5fef294-13e6-4972-84d0-2e385bf810d1)| ![Modelo_Contexto_Vinilos drawio](https://github.com/user-attachments/assets/2d32ac33-cf54-4d20-bfc6-aed7586fa71c)| ![Modelo_Paquetes_Vinilos drawio](https://github.com/user-attachments/assets/69c43687-b30b-4103-89f9-3d0bddd09b0b) | ![Modelo_Clases_Vinilos drawio](https://github.com/user-attachments/assets/73c23c0b-2693-4dc4-9f71-c913a10ac104)| 
+
+# Estrategia de Pruebas
+
+[Estrategia de Pruebas Vinilos.pdf](https://github.com/user-attachments/files/19787424/Estrategia.de.Pruebas.Vinilos.pdf)
+
+
 # Bitácora Semana 3
 
 Durante la segunda semana, el equipo de trabajo, conformado únicamente por Diego y Mariana, se centró en la revisión de la entrega del Sprint 1, para lo cual se revisaron los requerimientos y se ajustaron las tareas conforme a la nueva distribución de trabajo.
