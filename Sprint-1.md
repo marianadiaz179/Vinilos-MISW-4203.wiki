@@ -22,3 +22,13 @@ Por otro lado, Mariana se encargó de trabajar en la estrategia de pruebas para 
 El ambiente de trabajo fue dinámico y orientado a la mejora continua. Se logró mantener una comunicación efectiva entre los miembros del equipo, y todos los avances fueron documentados adecuadamente. Al final de la semana, se dejó preparado el terreno para la próxima fase, donde se dará seguimiento tanto a la implementación del MVVM como a las pruebas automatizadas que se realizarán la próxima semana.
 
 La próxima reunión se fijó para el lunes, en la que se actualizarán los avances y se planificarán las siguientes tareas del proyecto.
+
+# Bitácora Semana 4
+
+Durante la cuarta semana, el equipo de trabajo, conformado por Diego y Mariana, continuó con la implementación de los patrones de arquitectura necesarios para el proyecto. En esta ocasión, Mariana retomó el desarrollo del código para finalizar la implementación del patrón Repository, así como para completar los detalles pendientes de la estructura basada en MVVM (Model-View-ViewModel). Esta labor fue crucial para consolidar una base sólida que permita una correcta separación de responsabilidades en la aplicación.
+
+Posteriormente, el equipo se reunió para discutir en detalle la estrategia de abordaje de la HU001 (Historia de Usuario 1) y la construcción del homepage. A partir de esta sesión de trabajo colaborativo, se definieron las prioridades y la distribución de tareas para asegurar que ambos elementos quedaran correctamente implementados. Mariana se concentró en el desarrollo del homepage, asegurándose de integrar adecuadamente el acceso al catálogo de álbumes utilizando el patrón Repository ya finalizado.
+
+Mientras tanto, Diego enfocó sus esfuerzos en la ejecución de pruebas utilizando Espresso, con el objetivo de validar la estabilidad de la navegación y la presentación de los datos en la aplicación. Se priorizaron los flujos críticos previamente identificados en la planificación de pruebas de la semana anterior, garantizando así una cobertura adecuada en la validación de la funcionalidad.
+
+Al culminar la semana, se generó una versión APK de la aplicación, la cual fue instalada y probada en un dispositivo real. Esta prueba permitió verificar la correcta integración de las funcionalidades, la respuesta de la aplicación bajo condiciones reales y la identificación de ajustes menores que serán abordados en la siguiente etapa.
