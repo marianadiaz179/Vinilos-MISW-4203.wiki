@@ -18,6 +18,8 @@ Para este Sprint el alcance era únicamente una HU, a continuación se encuentra
 
 <img width="1512" alt="image" src="https://github.com/user-attachments/assets/fb2f82eb-086e-482f-9813-6135d1ade865" />
 
+En esta entrega, se implementó exitosamente la estrategia de pruebas E2E para validar la funcionalidad definida en [HU001](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166272&issue=PabloArrietaL%7CVinilos-MISW-4203%7C1), asegurando que la navegación desde la pantalla principal hasta el la vista de Albums se realice correctamente. Las pruebas verificaron que los elementos clave, como el título, la lista de álbumes, la descripción y el estado del ProgressBar, se muestren adecuadamente al usuario. Esta estrategia permitió asegurar que los requisitos funcionales de la HU se cumplieron de manera efectiva, validando el comportamiento esperado de la aplicación en un flujo completo de interacción.
+
 # Bitácora Semana 3
 
 Durante la segunda semana, el equipo de trabajo, conformado únicamente por Diego y Mariana, se centró en la revisión de la entrega del Sprint 1, para lo cual se revisaron los requerimientos y se ajustaron las tareas conforme a la nueva distribución de trabajo.
