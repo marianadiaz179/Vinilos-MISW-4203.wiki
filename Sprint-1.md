@@ -1,3 +1,5 @@
+_Nota: Para este Sprint se habló en la clase con el profesor Camilo debido a que somos dos integrantes y nos comentó que para esta entrega 1 HU estaría bien, se  espera que para la entrega 2 existan 3 HUs._
+
 # Diagramas de Arquitectura
 
 Nota: Hay elementos como Artista y Coleccionista que aún no están implementados por el alcance de esta entrega pero hacen parte del proyecto.
