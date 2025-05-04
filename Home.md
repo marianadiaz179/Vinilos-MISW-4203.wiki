@@ -6,7 +6,6 @@ En la sección de páginas (a la derecha), encontrarán todas las actividades or
 # Integrantes: 
 
 - Mariana Diaz - m.diaza2@uniandes.edu.co
-- Diego Acosta - d.acostao@uniandes.edu.co
 
 # Contrato
 
