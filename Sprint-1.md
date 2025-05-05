@@ -43,3 +43,18 @@ Posteriormente, el equipo se reunió para discutir en detalle la estrategia de a
 Mientras tanto, Diego enfocó sus esfuerzos en la ejecución de pruebas utilizando Espresso, con el objetivo de validar la estabilidad de la navegación y la presentación de los datos en la aplicación. Se priorizaron los flujos críticos previamente identificados en la planificación de pruebas de la semana anterior, garantizando así una cobertura adecuada en la validación de la funcionalidad.
 
 Al culminar la semana, se generó una versión APK de la aplicación, la cual fue instalada y probada en un dispositivo real. Esta prueba permitió verificar la correcta integración de las funcionalidades, la respuesta de la aplicación bajo condiciones reales y la identificación de ajustes menores que serán abordados en la siguiente etapa.
+
+# Estimación
+
+Al finalizar el Sprint 1, se realizó un análisis de estimación con el objetivo de evaluar la precisión de las estimaciones iniciales y detectar oportunidades de mejora para el Sprint 2. A continuación, se presenta una tabla comparativa entre el tiempo estimado y el tiempo real dedicado a cada tarea.
+
+<img width="544" alt="image" src="https://github.com/user-attachments/assets/5eb6a74c-bee4-4a12-899a-d46af8dde899" />
+
+
+Se ha adicionado un gráfico para visualizar correctamente la diferencia entre el tiempo estimado y el real
+
+<img width="593" alt="image" src="https://github.com/user-attachments/assets/ec870849-0b6d-4a24-bed2-92ce75e067fd" />
+
+En general, se observa una desviación negativa, lo que indica que la mayoría de las tareas requirieron menos tiempo del estimado. La única excepción fue la tarea de construcción de la arquitectura base, la cual tomó más tiempo del previsto. Esta desviación se atribuye principalmente a problemas de coordinación y al proceso de familiarización del equipo con las herramientas utilizadas, por lo que no representa un error significativo en la estimación inicial.
+
+Como conclusión, se sugiere ajustar las estimaciones para el siguiente sprint, asumiendo que las tareas relacionadas con el desarrollo de historias de usuario podrían requerir aproximadamente una hora menos que lo estimado previamente.
