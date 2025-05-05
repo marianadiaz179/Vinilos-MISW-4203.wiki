@@ -44,7 +44,16 @@ Mientras tanto, Diego enfocó sus esfuerzos en la ejecución de pruebas utilizan
 
 Al culminar la semana, se generó una versión APK de la aplicación, la cual fue instalada y probada en un dispositivo real. Esta prueba permitió verificar la correcta integración de las funcionalidades, la respuesta de la aplicación bajo condiciones reales y la identificación de ajustes menores que serán abordados en la siguiente etapa.
 
-# Estimación
+# Cierre de Sprint
+
+## Retrospectiva
+https://miro.com/welcomeonboard/UUxIQWE4R2xncUdPajJ6TkxXbVd5eURzYmtaMVBpNEZSK05wK1FEdnVFT2wvSUNWaGFCb0cxOVBBMFdPVFhhU3EweWhSRGM5dnYwckZOeHdhT2VxeFZSUGdnMTBmMTRHUDVPRjQrVjYxQmJ3WHlPb0oxbG1mUUNMdC8wdDZUdlBBd044SHFHaVlWYWk0d3NxeHNmeG9BPT0hdjE=?share_link_id=212214315112
+
+![Retrospectiva - G13](https://github.com/user-attachments/assets/0532a8a4-a488-4bf6-b48a-b49025edf8df)
+
+Este sprint se ha finalizado cumpliendo con todo lo acordado y necesario para la entrega pero hubo múltiples desacuerdos y falta de coordinación en el equipo que llevaron que debido a manejo del tiempo diferente se decidiera separar el equipo, la retrospectiva fue importante para identificar esto
+
+## Estimación
 
 Al finalizar el Sprint 1, se realizó un análisis de estimación con el objetivo de evaluar la precisión de las estimaciones iniciales y detectar oportunidades de mejora para el Sprint 2. A continuación, se presenta una tabla comparativa entre el tiempo estimado y el tiempo real dedicado a cada tarea.
 
@@ -59,7 +68,7 @@ En general, se observa una desviación negativa, lo que indica que la mayoría d
 
 Como conclusión, se sugiere ajustar las estimaciones para el siguiente sprint, asumiendo que las tareas relacionadas con el desarrollo de historias de usuario podrían requerir aproximadamente una hora menos que lo estimado previamente.
 
-# Velocidad
+## Velocidad
 
 Al analizar la velocidad del equipo durante la Iteración 1, se elaboró un gráfico de Burn Down Chart con base en los datos de trabajo estimado y real por día. En la siguiente tabla se muestra la evolución del trabajo pendiente a lo largo del sprint, donde se comparan el trabajo ideal (que representa una finalización constante y uniforme del trabajo) y el trabajo real (que refleja el progreso efectivo del equipo).
 
