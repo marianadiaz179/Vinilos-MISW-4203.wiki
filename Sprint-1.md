@@ -58,3 +58,16 @@ Se ha adicionado un gráfico para visualizar correctamente la diferencia entre e
 En general, se observa una desviación negativa, lo que indica que la mayoría de las tareas requirieron menos tiempo del estimado. La única excepción fue la tarea de construcción de la arquitectura base, la cual tomó más tiempo del previsto. Esta desviación se atribuye principalmente a problemas de coordinación y al proceso de familiarización del equipo con las herramientas utilizadas, por lo que no representa un error significativo en la estimación inicial.
 
 Como conclusión, se sugiere ajustar las estimaciones para el siguiente sprint, asumiendo que las tareas relacionadas con el desarrollo de historias de usuario podrían requerir aproximadamente una hora menos que lo estimado previamente.
+
+# Velocidad
+
+Al analizar la velocidad del equipo durante la Iteración 1, se elaboró un gráfico de Burn Down Chart con base en los datos de trabajo estimado y real por día. En la siguiente tabla se muestra la evolución del trabajo pendiente a lo largo del sprint, donde se comparan el trabajo ideal (que representa una finalización constante y uniforme del trabajo) y el trabajo real (que refleja el progreso efectivo del equipo).
+
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/e1704b31-530f-4a0c-8603-7acf6d64ce88" />
+
+A partir de estos datos se generó el gráfico correspondiente, en el cual se puede observar que la línea de trabajo pendiente (real) se mantuvo por encima de la línea ideal durante la mayor parte del sprint.
+
+<img width="683" alt="image" src="https://github.com/user-attachments/assets/56ed9527-0206-43dd-a4df-58d5fb46ff2f" />
+
+Esto indica que el equipo avanzó más lentamente de lo planeado inicialmente. Sin embargo, a pesar de esta diferencia en el ritmo, todas las tareas fueron completadas dentro del plazo establecido. Este resultado muestra que el equipo fue capaz de adaptarse, recuperar el ritmo y cumplir los objetivos del sprint. Para iteraciones futuras, será importante distribuir mejor el esfuerzo diario y considerar los factores que pueden afectar la velocidad real del equipo.
+
