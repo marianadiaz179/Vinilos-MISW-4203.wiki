@@ -8,7 +8,7 @@ Nota: Hay elementos como Artista y Coleccionista que aún no están implementado
 
 # Estrategia de Pruebas
 
-[Estrategia de Pruebas Vinilos - Sprint 2.pdf](https://github.com/user-attachments/files/20151554/Estrategia.de.Pruebas.Vinilos.-.Sprint.2.pdf)
+[Estrategia de Pruebas Vinilos - Sprint 2.pdf](https://github.com/user-attachments/files/20151567/Estrategia.de.Pruebas.Vinilos.-.Sprint.2.pdf)
 
 
 # Bitácora Semana 5
