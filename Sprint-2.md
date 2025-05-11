@@ -10,6 +10,12 @@ Nota: Hay elementos como Artista y Coleccionista que aún no están implementado
 
 [Estrategia de Pruebas Vinilos - Sprint 2.pdf](https://github.com/user-attachments/files/20151567/Estrategia.de.Pruebas.Vinilos.-.Sprint.2.pdf)
 
+# Resultados de Pruebas E2E Espresso
+
+Para este Sprint el alcance era agregar otra HU, a continuación se encuentra la evidencia de los resultados de las pruebas para [HU002](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166283&issue=PabloArrietaL%7CVinilos-MISW-4203%7C2)
+
+<img width="1468" alt="image" src="https://github.com/user-attachments/assets/213bd7bc-e6b3-43ce-85ea-c019c516b896" />
+
 
 # Bitácora Semana 5
 
