@@ -16,6 +16,52 @@ Para este Sprint el alcance era agregar otra HU, a continuación se encuentra la
 
 <img width="1468" alt="image" src="https://github.com/user-attachments/assets/213bd7bc-e6b3-43ce-85ea-c019c516b896" />
 
+# Code Inspection
+
+A continuación se pueden observar los resultados del inspector de código que genera Android Studio
+
+<img width="806" alt="image" src="https://github.com/user-attachments/assets/ea6efb61-c21f-4e45-bca4-0f337648d9a8" />
+
+# Micro Optimizaciones
+
+## Unused resourced
+
+En primer lugar se realizó una micro optimización al eliminar los elementos que no están siendo usados por el código (Se puede verificar en la rama `feature/hu002-espresso-tests`) como se señala en la inspección de código, principalmente en los archivos de circle_shape, strings, dimens y themes. Inicialmente se veía de esta forma el inspector de código:
+
+<img width="668" alt="image" src="https://github.com/user-attachments/assets/1f922a54-50f1-4994-a278-96b62637bbdf" />
+
+Despues de realizar los ajustes y eliminar los archivos no utilizados se puede verificar en el inspector de código que ya no salen los warning relacionados a _'Unused resources'_
+
+<img width="546" alt="image" src="https://github.com/user-attachments/assets/c7cd760c-528f-4c21-ad84-42c3bc53073f" />
+
+## Optimización del RecyclerView con DiffUtil
+
+En el AlbumsAdapter, se estaba utilizando notifyDataSetChanged() cada vez que se asignaba una nueva lista de álbumes. Este enfoque provoca una invalidación total del RecyclerView, obligando al LayoutManager a volver a generar y relayoutar todos los ítems visibles, lo cual impacta negativamente el rendimiento, especialmente en listas grandes.
+
+Se implementó DiffUtil, una utilidad de Android que compara dos listas y calcula eficientemente las diferencias entre ellas. De este modo, el RecyclerView actualiza solo los ítems que han cambiado.
+
+<img width="725" alt="image" src="https://github.com/user-attachments/assets/7866ff37-3163-4f4b-8a6c-d26a115f4cb7" />
+
+Y el setter en el Adapter se ha actualizado para ya no utilizar notifyDataSetChanged()
+
+`var albums: List<Album> = emptyList()`
+    `set(value) {`
+        `val diffResult = DiffUtil.calculateDiff(AlbumDiffCallback(field, value))`
+        `field = value`
+        `diffResult.dispatchUpdatesTo(this)`
+    `}`
+
+# Profiler
+
+## Resultados Antes
+
+<img width="1442" alt="image" src="https://github.com/user-attachments/assets/c44a8861-5430-4699-bc31-35eb054bbfcd" />
+
+<img width="1465" alt="image" src="https://github.com/user-attachments/assets/f132aa86-1920-4989-a8fa-7105094f7814" />
+
+<img width="1481" alt="image" src="https://github.com/user-attachments/assets/4191bb9a-87c3-40fa-9d65-8310d8e4a1de" />
+
+<img width="1473" alt="image" src="https://github.com/user-attachments/assets/b082d927-611b-4bbd-b6a5-0bc6109871f2" />
 
 # Bitácora Semana 5
 
