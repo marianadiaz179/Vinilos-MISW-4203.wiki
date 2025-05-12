@@ -98,23 +98,51 @@ Esto se aplicó en los otros elementos que mostraba el inspector de código, es 
 
 ## Resultados Antes
 
+### **Capture System Activities (System Trace)**
+
 <img width="1442" alt="image" src="https://github.com/user-attachments/assets/c44a8861-5430-4699-bc31-35eb054bbfcd" />
+
+### **CPU HotSpots**
 
 <img width="1465" alt="image" src="https://github.com/user-attachments/assets/f132aa86-1920-4989-a8fa-7105094f7814" />
 
+### **Memory Consumption**
+
 <img width="1481" alt="image" src="https://github.com/user-attachments/assets/4191bb9a-87c3-40fa-9d65-8310d8e4a1de" />
+
+### **Live Telemetry**
 
 <img width="1473" alt="image" src="https://github.com/user-attachments/assets/b082d927-611b-4bbd-b6a5-0bc6109871f2" />
 
 ## Resultados Despues
 
+### **Capture System Activities (System Trace)**
+
 <img width="1475" alt="image" src="https://github.com/user-attachments/assets/69965f4b-56af-4973-9b21-281c47b67623" />
+
+### **CPU HotSpots**
 
 <img width="1472" alt="image" src="https://github.com/user-attachments/assets/36fdb328-c560-46ae-8449-c6ee03b3bbff" />
 
+### **Memory Consumption**
+
 <img width="1442" alt="image" src="https://github.com/user-attachments/assets/26097396-1d4b-4b3c-82e6-6b10abbcac92" />
 
+### **Live Telemetry**
+
 <img width="1456" alt="image" src="https://github.com/user-attachments/assets/d1414977-a800-48eb-b8df-4caf293fec4d" />
+
+## Análisis de Desempeño
+
+Como se había mencionado en los tutoriales, en muchos casos las micro optimizaciones no generan cambios drásticos en las métricas mostradas por Android Profiler. Sin embargo, tras aplicar algunos ajustes puntuales en el código como se evidencia en la sección de micro optimizaciones se pueden ver algunos cambios sutiles.
+
+* **Uso de CPU:** En la vista de CPU HotSpots se aprecia que, tras las optimizaciones, la CPU no se eleva tanto como en la versión anterior. Esto sugiere una mejor gestión del procesamiento en segundo plano y una reducción de operaciones innecesarias durante la navegación y carga de contenido.
+
+* **Consumo de memoria:** En el gráfico de Memory Consumption se nota una mejora importante: la línea punteada que representa el umbral crítico de memoria ya no es superada en la nueva versión. Esto indica que las fugas de memoria han sido mitigadas o eliminadas, y que las asignaciones de objetos se están manejando de forma más eficiente.
+
+* **Estabilidad del sistema:** En el System Trace y la Live Telemetry, se observa un comportamiento más estable y menos saturación del hilo principal. No se detectaron ANRs ni bloqueos durante la interacción del usuario.
+
+Estos resultados confirman que, aunque las optimizaciones aplicadas son micro en escala, tienen un impacto positivo en la experiencia general del usuario, particularmente en la fluidez y estabilidad de la aplicación bajo uso continuo o intensivo.
 
 
 # Bitácora Semana 5
@@ -126,3 +154,13 @@ En primer lugar, se revisó el feedback recibido tras la finalización del Sprin
 Como parte del proceso de mejora continua, también se realizó la retrospectiva correspondiente al Sprint 1. Esta instancia fue fundamental para reflexionar sobre los desafíos enfrentados, los aprendizajes adquiridos y las acciones concretas que se pueden aplicar en adelante para optimizar el flujo de trabajo.
 
 Una vez completadas estas actividades, se dio inicio al Sprint 2, centrando el esfuerzo en el desarrollo de la Historia de Usuario 002 (HU002). En esta etapa, Mariana comenzó a trabajar con corutinas para optimizar el manejo de operaciones asincrónicas dentro de la aplicación, así como en la implementación de mecanismos de caché que permitan mejorar el rendimiento y la experiencia de usuario. Estos avances sientan las bases para una aplicación más eficiente y robusta en sus próximas entregas.
+
+# Bitácora Semana 6
+
+Durante la sexta semana, se continuó con el desarrollo del proyecto, manteniendo el enfoque en la Historia de Usuario 002 (HU002). Como primer paso, se ajustó la estrategia de pruebas para dar mayor énfasis a los aspectos de desempeño, en respuesta al feedback recibido. Esta decisión permitió alinear mejor los criterios de calidad con las expectativas del usuario final y los objetivos técnicos del producto.
+
+Posteriormente, se llevaron a cabo pruebas de extremo a extremo (E2E) para validar la funcionalidad completa de HU002 en un entorno controlado, asegurando que todos los componentes interactuaran correctamente y sin generar errores. Estas pruebas fueron clave para detectar posibles cuellos de botella o problemas de integración tempranamente.
+
+Con base en los resultados obtenidos, se implementaron micro-optimizaciones en el código, acompañadas de la incorporación de buenas prácticas relacionadas con el consumo de memoria y la prevención de ANRs. Estas mejoras no solo contribuyeron a la estabilidad de la aplicación, sino que también facilitaron un análisis más preciso mediante el uso de herramientas de profiling.
+
+El análisis del rendimiento en el profiler evidenció cambios sutiles pero significativos que mejoran la experiencia de usuario, especialmente en términos de fluidez y tiempos de respuesta. Estos hallazgos servirán como referencia para seguir fortaleciendo el desempeño de la aplicación en las siguientes etapas del desarrollo.
