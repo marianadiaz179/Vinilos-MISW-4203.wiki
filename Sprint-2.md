@@ -24,8 +24,6 @@ A continuación se pueden observar los resultados del inspector de código que g
 
 # Micro Optimizaciones
 
-Es importante resaltar que se realizaron e implementaron corrutinas, que tambien se pueden considerar micro optimizaciones y se evidencia principalmente en el archivo de `NetworkAdapter.kt`
-
 ## Unused resourced
 
 En primer lugar se realizó una micro optimización al eliminar los elementos que no están siendo usados por el código (Se puede verificar en la rama `feature/hu002-espresso-tests`) como se señala en la inspección de código, principalmente en los archivos de circle_shape, strings, dimens y themes. Inicialmente se veía de esta forma el inspector de código:
@@ -73,6 +71,14 @@ CacheManager: El CacheManager es una clase singleton que utiliza un HashMap para
 El código de esta optimización se puede encontrar en esta rama `feature/cache-comments`
 
 # Buenas Prácticas para ANRs
+
+## Corrutinas
+
+Para mejorar el desempeño y prevenir ANRs (Application Not Responding), se implementaron corrutinas en la aplicación. Las corrutinas permiten realizar tareas asincrónicas sin bloquear el hilo principal, asegurando que la UI siga siendo receptiva, especialmente durante operaciones de red.
+
+En el archivo `NetworkServiceAdapter.kt`, las corrutinas fueron implementadas para manejar las solicitudes de red de manera asíncrona, evitando bloqueos y garantizando una experiencia de usuario más fluida.
+
+<img width="946" alt="image" src="https://github.com/user-attachments/assets/3f861fb1-6ddf-421f-a708-6d6f23e36ab0" />
 
 ## Optimización del RecyclerView con DiffUtil
 
