@@ -56,9 +56,13 @@ Y el setter en el Adapter se ha actualizado para ya no utilizar notifyDataSetCha
 Esto se aplicó en los otros elementos que mostraba el inspector de código, es decir, en Comments y Home y se pueden observar en la rama 
 `feature/micro-optimization-optimize-recyclerview`
 
+# Buenas Prácticas para el Consumo de Memoria
+
 ## Optimización de Renderizado: Overdraw del Layout Principal
 
 Durante el análisis estático del layout principal de la pantalla (archivo XML), Android Lint emitió un warning por overdraw. Este ocurre cuando el sistema dibuja múltiples fondos en capas innecesarias, afectando negativamente el rendimiento de la interfaz.
+
+El overdraw ocurre cuando se dibujan múltiples fondos innecesarios, lo que no solo afecta al rendimiento visual, sino que también incrementa el consumo de memoria gráfica.
 
 <img width="1356" alt="image" src="https://github.com/user-attachments/assets/a83d7772-6655-4b5a-b8a5-6aed3644ddb2" />
 
@@ -66,7 +70,17 @@ Se eliminó el atributo android:background del ScrollView en el layout principal
 
 <img width="1027" alt="image" src="https://github.com/user-attachments/assets/30210519-cc0a-45d8-9c7c-2de1f054da70" />
 
-Eliminar fondos redundantes es una buena práctica de optimización visual en Android. En este caso, confiamos en el tema para definir el fondo, evitando un overdraw innecesario.
+Eliminar fondos redundantes es una buena práctica de optimización visual en Android. En este caso, confiamos en el tema para definir el fondo, evitando un overdraw innecesario. El código de esta optimización se puede encontrar en esta rama `feature/micro-optimization-overdraw`
+
+## Implementación de Caché para Optimización de Memoria
+
+Para mejorar el rendimiento de la aplicación y optimizar el uso de memoria, se implementó un sistema de caché para almacenar los comentarios de los álbumes. Este enfoque permite reducir el número de peticiones repetidas y reutilizar datos almacenados, lo cual es especialmente útil cuando los datos no cambian frecuentemente.
+
+CacheManager: El CacheManager es una clase singleton que utiliza un HashMap para almacenar los comentarios de cada álbum, identificados por su albumId.
+
+<img width="771" alt="image" src="https://github.com/user-attachments/assets/6c42ea36-b415-49db-ad4d-91498f8278a3" />
+
+El código de esta optimización se puede encontrar en esta rama `feature/cache-comments`
 
 # Profiler
 
