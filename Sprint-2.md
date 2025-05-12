@@ -24,6 +24,8 @@ A continuación se pueden observar los resultados del inspector de código que g
 
 # Micro Optimizaciones
 
+Es importante resaltar que se realizaron e implementaron corrutinas, que tambien se pueden considerar micro optimizaciones y se evidencia principalmente en el archivo de `NetworkAdapter.kt`
+
 ## Unused resourced
 
 En primer lugar se realizó una micro optimización al eliminar los elementos que no están siendo usados por el código (Se puede verificar en la rama `feature/hu002-espresso-tests`) como se señala en la inspección de código, principalmente en los archivos de circle_shape, strings, dimens y themes. Inicialmente se veía de esta forma el inspector de código:
