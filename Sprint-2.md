@@ -34,27 +34,15 @@ Despues de realizar los ajustes y eliminar los archivos no utilizados se puede v
 
 <img width="546" alt="image" src="https://github.com/user-attachments/assets/c7cd760c-528f-4c21-ad84-42c3bc53073f" />
 
-## Optimización del RecyclerView con DiffUtil
+## Actualización de permisos de almacenamiento (Scoped Storage)
 
-En el AlbumsAdapter, se estaba utilizando notifyDataSetChanged() cada vez que se asignaba una nueva lista de álbumes. Este enfoque provoca una invalidación total del RecyclerView, obligando al LayoutManager a volver a generar y relayoutar todos los ítems visibles, lo cual impacta negativamente el rendimiento, especialmente en listas grandes.
+Como parte de las micro optimizaciones aplicadas al proyecto, se actualizó el uso de permisos obsoletos relacionados con el acceso al almacenamiento externo. El permiso READ_EXTERNAL_STORAGE fue reemplazado por los nuevos permisos granulares introducidos en Android 13: READ_MEDIA_IMAGES, READ_MEDIA_VIDEO y READ_MEDIA_AUDIO, de acuerdo con las mejores prácticas actuales y las políticas de Google Play.
 
-<img width="707" alt="image" src="https://github.com/user-attachments/assets/f91dd3e4-9523-492f-a884-0de82b7819d0" />
+Esto mejora la compatibilidad con versiones recientes de Android y reduce errores relacionados con accesos no permitidos, alineando el proyecto con el modelo de Scoped Storage que ofrece mayor seguridad y control sobre los archivos multimedia.
 
-Se implementó DiffUtil, una utilidad de Android que compara dos listas y calcula eficientemente las diferencias entre ellas. De este modo, el RecyclerView actualiza solo los ítems que han cambiado.
+<img width="1386" alt="image" src="https://github.com/user-attachments/assets/da407699-6ace-4554-a8b4-d9df9e0079b1" />
 
-<img width="725" alt="image" src="https://github.com/user-attachments/assets/7866ff37-3163-4f4b-8a6c-d26a115f4cb7" />
-
-Y el setter en el Adapter se ha actualizado para ya no utilizar notifyDataSetChanged()
-
-`var albums: List<Album> = emptyList()`
-    `set(value) {`
-        `val diffResult = DiffUtil.calculateDiff(AlbumDiffCallback(field, value))`
-        `field = value`
-        `diffResult.dispatchUpdatesTo(this)`
-    `}`
-
-Esto se aplicó en los otros elementos que mostraba el inspector de código, es decir, en Comments y Home y se pueden observar en la rama 
-`feature/micro-optimization-optimize-recyclerview`
+Esta mejora se aplicó en la rama `feature/micro-optimization-storage-permissions`.
 
 # Buenas Prácticas para el Consumo de Memoria
 
@@ -82,6 +70,30 @@ CacheManager: El CacheManager es una clase singleton que utiliza un HashMap para
 
 El código de esta optimización se puede encontrar en esta rama `feature/cache-comments`
 
+# Buenas Prácticas para ANRs
+
+## Optimización del RecyclerView con DiffUtil
+
+En el AlbumsAdapter, se estaba utilizando notifyDataSetChanged() cada vez que se asignaba una nueva lista de álbumes. Este enfoque provoca una invalidación total del RecyclerView, obligando al LayoutManager a volver a generar y relayoutar todos los ítems visibles, lo cual impacta negativamente el rendimiento, especialmente en listas grandes.
+
+<img width="707" alt="image" src="https://github.com/user-attachments/assets/f91dd3e4-9523-492f-a884-0de82b7819d0" />
+
+Se implementó DiffUtil, una utilidad de Android que compara dos listas y calcula eficientemente las diferencias entre ellas. De este modo, el RecyclerView actualiza solo los ítems que han cambiado.
+
+<img width="725" alt="image" src="https://github.com/user-attachments/assets/7866ff37-3163-4f4b-8a6c-d26a115f4cb7" />
+
+Y el setter en el Adapter se ha actualizado para ya no utilizar notifyDataSetChanged()
+
+`var albums: List<Album> = emptyList()`
+    `set(value) {`
+        `val diffResult = DiffUtil.calculateDiff(AlbumDiffCallback(field, value))`
+        `field = value`
+        `diffResult.dispatchUpdatesTo(this)`
+    `}`
+
+Esto se aplicó en los otros elementos que mostraba el inspector de código, es decir, en Comments y Home y se pueden observar en la rama 
+`feature/micro-optimization-optimize-recyclerview`
+
 # Profiler
 
 ## Resultados Antes
@@ -93,6 +105,17 @@ El código de esta optimización se puede encontrar en esta rama `feature/cache-
 <img width="1481" alt="image" src="https://github.com/user-attachments/assets/4191bb9a-87c3-40fa-9d65-8310d8e4a1de" />
 
 <img width="1473" alt="image" src="https://github.com/user-attachments/assets/b082d927-611b-4bbd-b6a5-0bc6109871f2" />
+
+## Resultados Despues
+
+<img width="1475" alt="image" src="https://github.com/user-attachments/assets/69965f4b-56af-4973-9b21-281c47b67623" />
+
+<img width="1472" alt="image" src="https://github.com/user-attachments/assets/36fdb328-c560-46ae-8449-c6ee03b3bbff" />
+
+<img width="1442" alt="image" src="https://github.com/user-attachments/assets/26097396-1d4b-4b3c-82e6-6b10abbcac92" />
+
+<img width="1456" alt="image" src="https://github.com/user-attachments/assets/d1414977-a800-48eb-b8df-4caf293fec4d" />
+
 
 # Bitácora Semana 5
 
