@@ -56,6 +56,18 @@ Y el setter en el Adapter se ha actualizado para ya no utilizar notifyDataSetCha
 Esto se aplicó en los otros elementos que mostraba el inspector de código, es decir, en Comments y Home y se pueden observar en la rama 
 `feature/micro-optimization-optimize-recyclerview`
 
+## Optimización de Renderizado: Overdraw del Layout Principal
+
+Durante el análisis estático del layout principal de la pantalla (archivo XML), Android Lint emitió un warning por overdraw. Este ocurre cuando el sistema dibuja múltiples fondos en capas innecesarias, afectando negativamente el rendimiento de la interfaz.
+
+<img width="1356" alt="image" src="https://github.com/user-attachments/assets/a83d7772-6655-4b5a-b8a5-6aed3644ddb2" />
+
+Se eliminó el atributo android:background del ScrollView en el layout principal, evitando así el renderizado redundante
+
+<img width="1027" alt="image" src="https://github.com/user-attachments/assets/30210519-cc0a-45d8-9c7c-2de1f054da70" />
+
+Eliminar fondos redundantes es una buena práctica de optimización visual en Android. En este caso, confiamos en el tema para definir el fondo, evitando un overdraw innecesario.
+
 # Profiler
 
 ## Resultados Antes
