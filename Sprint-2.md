@@ -38,6 +38,8 @@ Despues de realizar los ajustes y eliminar los archivos no utilizados se puede v
 
 En el AlbumsAdapter, se estaba utilizando notifyDataSetChanged() cada vez que se asignaba una nueva lista de álbumes. Este enfoque provoca una invalidación total del RecyclerView, obligando al LayoutManager a volver a generar y relayoutar todos los ítems visibles, lo cual impacta negativamente el rendimiento, especialmente en listas grandes.
 
+<img width="707" alt="image" src="https://github.com/user-attachments/assets/f91dd3e4-9523-492f-a884-0de82b7819d0" />
+
 Se implementó DiffUtil, una utilidad de Android que compara dos listas y calcula eficientemente las diferencias entre ellas. De este modo, el RecyclerView actualiza solo los ítems que han cambiado.
 
 <img width="725" alt="image" src="https://github.com/user-attachments/assets/7866ff37-3163-4f4b-8a6c-d26a115f4cb7" />
@@ -50,6 +52,9 @@ Y el setter en el Adapter se ha actualizado para ya no utilizar notifyDataSetCha
         `field = value`
         `diffResult.dispatchUpdatesTo(this)`
     `}`
+
+Esto se aplicó en los otros elementos que mostraba el inspector de código, es decir, en Comments y Home y se pueden observar en la rama 
+`feature/micro-optimization-optimize-recyclerview`
 
 # Profiler
 
