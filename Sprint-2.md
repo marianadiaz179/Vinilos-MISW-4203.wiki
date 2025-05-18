@@ -172,3 +172,39 @@ Posteriormente, se llevaron a cabo pruebas de extremo a extremo (E2E) para valid
 Con base en los resultados obtenidos, se implementaron micro-optimizaciones en el código, acompañadas de la incorporación de buenas prácticas relacionadas con el consumo de memoria y la prevención de ANRs. Estas mejoras no solo contribuyeron a la estabilidad de la aplicación, sino que también facilitaron un análisis más preciso mediante el uso de herramientas de profiling.
 
 El análisis del rendimiento en el profiler evidenció cambios sutiles pero significativos que mejoran la experiencia de usuario, especialmente en términos de fluidez y tiempos de respuesta. Estos hallazgos servirán como referencia para seguir fortaleciendo el desempeño de la aplicación en las siguientes etapas del desarrollo.
+
+# Cierre de Sprint 2
+
+## Retrospectiva - Sprint 2 
+https://miro.com/welcomeonboard/UUxIQWE4R2xncUdPajJ6TkxXbVd5eURzYmtaMVBpNEZSK05wK1FEdnVFT2wvSUNWaGFCb0cxOVBBMFdPVFhhU3EweWhSRGM5dnYwckZOeHdhT2VxeFZSUGdnMTBmMTRHUDVPRjQrVjYxQmJ3WHlPb0oxbG1mUUNMdC8wdDZUdlBBd044SHFHaVlWYWk0d3NxeHNmeG9BPT0hdjE=?share_link_id=212214315112
+
+![Retrospectiva - G13](https://github.com/user-attachments/assets/0532a8a4-a488-4bf6-b48a-b49025edf8df)
+
+Este sprint se ha finalizado cumpliendo con todo lo acordado y necesario para la entrega pero hubo múltiples desacuerdos y falta de coordinación en el equipo que llevaron que debido a manejo del tiempo diferente se decidiera separar el equipo, la retrospectiva fue importante para identificar esto
+
+## Estimación - Sprint 2 
+
+Al finalizar el Sprint 2, se realizó un análisis de estimación con el objetivo de evaluar la precisión de las estimaciones iniciales y detectar oportunidades de mejora para el Sprint 3. A continuación, se presenta una tabla comparativa entre el tiempo estimado y el tiempo real dedicado a cada tarea.
+
+<img width="332" alt="image" src="https://github.com/user-attachments/assets/06ae9eb1-76a0-412d-ada6-094340bda8a6" />
+
+
+Se ha adicionado un gráfico para visualizar correctamente la diferencia entre el tiempo estimado y el real
+
+<img width="614" alt="image" src="https://github.com/user-attachments/assets/541f8f06-0678-41ef-bfde-7164b883d3a1" />
+
+Se observa una desviación negativa en casi todas las tareas, lo que indica que la mayoría requirió menos tiempo del estimado, o exactamente el tiempo planificado. Esto es positivo, ya que sugiere que, a medida que se gana experiencia con el lenguaje y la plataforma, la curva de aprendizaje disminuye, permitiendo realizar entregas de valor con mayor frecuencia.
+
+Como conclusión, se recomienda ajustar las estimaciones para el próximo sprint, considerando que las tareas relacionadas con el desarrollo de historias de usuario podrían requerir aproximadamente una hora menos de lo estimado previamente.
+
+## Velocidad
+
+Al analizar la velocidad del equipo durante la Iteración 2, se elaboró un gráfico de Burn Down Chart con base en los datos de trabajo estimado y real por día. En la siguiente tabla se muestra la evolución del trabajo pendiente a lo largo del sprint, donde se comparan el trabajo ideal (que representa una finalización constante y uniforme del trabajo) y el trabajo real (que refleja el progreso efectivo del equipo).
+
+<img width="331" alt="image" src="https://github.com/user-attachments/assets/ba75cc5c-3cd8-4620-a076-ca2bb1d1ca6d" />
+
+A partir de estos datos se generó el gráfico correspondiente, en el cual se puede observar que la línea de trabajo pendiente (real) se mantuvo por encima de la línea ideal durante la mayor parte del sprint.
+
+<img width="451" alt="image" src="https://github.com/user-attachments/assets/35f0b999-dccc-4c14-8a40-63a61fc0833e" />
+
+Esto indica que el equipo avanzó a un ritmo más lento de lo inicialmente planificado. Sin embargo, a pesar de esta diferencia, todas las tareas fueron completadas dentro del plazo establecido. Al comparar estos resultados con los del Sprint 1, se observa una mejora en la velocidad del equipo, ya que, aunque aún existen diferencias, las líneas de tiempo estimada y real están más alineadas. Esto también sugiere que podrían ser necesarios algunos ajustes en la estimación y distribución del trabajo para futuros sprints.
