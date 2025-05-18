@@ -176,11 +176,12 @@ El análisis del rendimiento en el profiler evidenció cambios sutiles pero sign
 # Cierre de Sprint 2
 
 ## Retrospectiva - Sprint 2 
-https://miro.com/welcomeonboard/UUxIQWE4R2xncUdPajJ6TkxXbVd5eURzYmtaMVBpNEZSK05wK1FEdnVFT2wvSUNWaGFCb0cxOVBBMFdPVFhhU3EweWhSRGM5dnYwckZOeHdhT2VxeFZSUGdnMTBmMTRHUDVPRjQrVjYxQmJ3WHlPb0oxbG1mUUNMdC8wdDZUdlBBd044SHFHaVlWYWk0d3NxeHNmeG9BPT0hdjE=?share_link_id=212214315112
 
-![Retrospectiva - G13](https://github.com/user-attachments/assets/0532a8a4-a488-4bf6-b48a-b49025edf8df)
+https://miro.com/app/board/uXjVIzplmfg=/?share_link_id=390178475371
 
-Este sprint se ha finalizado cumpliendo con todo lo acordado y necesario para la entrega pero hubo múltiples desacuerdos y falta de coordinación en el equipo que llevaron que debido a manejo del tiempo diferente se decidiera separar el equipo, la retrospectiva fue importante para identificar esto
+![Retrospectiva Sprint 2 - G13](https://github.com/user-attachments/assets/4974a0ff-87bf-4b60-b98c-03aec1355096)
+
+Este sprint se ha finalizado cumpliendo con todo lo acordado y necesario para la entrega.
 
 ## Estimación - Sprint 2 
 
