@@ -1,6 +1,10 @@
 # Accesibilidad
 
+La accesibilidad es un aspecto fundamental en el desarrollo de aplicaciones móviles, ya que garantiza que todos los usuarios, incluidas personas con discapacidades, puedan interactuar con la aplicación de manera efectiva. A continuación se presentan los resultados de distintas pruebas realizadas para evaluar el cumplimiento de buenas prácticas de accesibilidad en la aplicación.
+
 ## Resultados Prueba de Accesibilidad con App Externa
+
+Se utilizó una herramienta de evaluación externa de accesibilidad para analizar distintas pantallas de la aplicación. Esta herramienta identifica problemas relacionados con el contraste, etiquetas ausentes, jerarquía de navegación y elementos no accesibles
 
 | Home Page | Lista Album | Lista Album | Lista Album |
 |-----------|-------------|-------------|------------------|
@@ -12,9 +16,13 @@
 
 ## Resultados de Pruebas con Talkback
 
+Se realizó una prueba manual utilizando Talkback, el lector de pantalla de Android, para verificar la experiencia de usuario para personas con discapacidad visual. La prueba incluyó navegación por voz, lectura de elementos interactivos y validación de etiquetas.
+
 [Demo Aplicación con Talkback](https://uniandes-my.sharepoint.com/:v:/g/personal/m_diaza2_uniandes_edu_co/EbJAgAa8QrNIkv5R7Btc_ZABPSzyl6HhTH8LRecKNc9OnQ?e=BTRbxJ)
 
 ## Resultados del Code Inspector - Accesibilidad
+
+Se utilizó el Code Inspector de Android Studio para identificar advertencias y errores de accesibilidad directamente en el código. Esta herramienta ayuda a detectar problemas estructurales como la falta de contentDescription, bajo contraste de color o estructuras semánticas incorrectas.
 
 <img width="631" alt="image" src="https://github.com/user-attachments/assets/1e47d178-5ced-45ea-98b8-621b70602d13" />
 
