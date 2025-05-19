@@ -36,6 +36,13 @@ Se utilizó el Code Inspector de Android Studio para identificar advertencias y 
 
 <img width="631" alt="image" src="https://github.com/user-attachments/assets/1e47d178-5ced-45ea-98b8-621b70602d13" />
 
+# Bitácora Semana 7
 
+Durante la séptima semana se llevó a cabo el cierre del Sprint 2, lo cual incluyó una retrospectiva detallada, así como un análisis de la estimación y la velocidad alcanzada en comparación con lo planificado. Esta revisión permitió identificar avances sostenidos en la eficiencia del desarrollo, así como ajustar nuevamente las proyecciones para los siguientes sprints, reforzando el enfoque en la entrega de valor continuo.
 
+Como parte del compromiso con la calidad del producto, se ajustó la estrategia de pruebas para incorporar nuevas dimensiones: las pruebas de reconocimiento y accesibilidad. Esta decisión respondió tanto a lineamientos de buenas prácticas como a la necesidad de ofrecer una aplicación más inclusiva y usable para distintos perfiles de usuario.
+
+Posteriormente, se dio inicio al trabajo específico sobre la accesibilidad de la aplicación. Para ello, se utilizaron herramientas como Accessibility Scanner, TalkBack y el Code Inspector de Android Studio. Estas pruebas permitieron evaluar el cumplimiento de estándares de accesibilidad y detectar barreras que podrían afectar la experiencia de usuarios con necesidades específicas.
+
+A partir de los hallazgos identificados durante esta fase de evaluación, se comenzó a trabajar en una serie de mejoras dirigidas a resolver los problemas detectados. Estas incluyen ajustes en la estructura del layout, etiquetado de componentes, mejoras en el contraste de colores y una navegación más fluida.
 
