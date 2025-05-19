@@ -12,7 +12,7 @@
 
 La accesibilidad es un aspecto fundamental en el desarrollo de aplicaciones móviles, ya que garantiza que todos los usuarios, incluidas personas con discapacidades, puedan interactuar con la aplicación de manera efectiva. A continuación se presentan los resultados de distintas pruebas realizadas para evaluar el cumplimiento de buenas prácticas de accesibilidad en la aplicación.
 
-## Resultados Prueba de Accesibilidad con App Externa
+## Accesibility Scanner
 
 Se utilizó una herramienta de evaluación externa de accesibilidad para analizar distintas pantallas de la aplicación. Esta herramienta identifica problemas relacionados con el contraste, etiquetas ausentes, jerarquía de navegación y elementos no accesibles
 
@@ -24,17 +24,33 @@ Se utilizó una herramienta de evaluación externa de accesibilidad para analiza
 |-----------|-------------|-------------|------------------|
 | <img width="268" alt="image" src="https://github.com/user-attachments/assets/d30c4ee7-f7cf-4391-a21a-c80391ecf9d7" /> | <img width="274" alt="image" src="https://github.com/user-attachments/assets/d8a589e9-0eef-4d00-a3d3-e4df4e0100b6" /> | <img width="275" alt="image" src="https://github.com/user-attachments/assets/cb711bea-b177-4461-b282-e950429e38c0" /> | <img width="282" alt="image" src="https://github.com/user-attachments/assets/32ddd858-9566-4a9b-8a33-b606608dd9a9" /> |
 
-## Resultados de Pruebas con Talkback
+------------
+
+<img width="279" alt="image" src="https://github.com/user-attachments/assets/c134b667-f9bc-4610-8b07-6d3ed5626e93" />
+
+Al realizar este análisis se hicieron las correcciones que eran sugeridas por el Scanner, como ajustar el toolbar y las descripciones de los elementos para mejorar la experiencia de Talkback, asi como el contraste para mejor visibilidad. Las mejoras se han registrado en la siguiente rama: `feature/accesibility-scanner-improvements`
+
+Se hizo el escaneo de nuevo y podemos ver que exitosamente ya no se sugieren cambios
+
+<img width="278" alt="image" src="https://github.com/user-attachments/assets/e3d73248-546f-461d-a68f-7d77cb7296d2" />
+
+## Talkback
 
 Se realizó una prueba manual utilizando Talkback, el lector de pantalla de Android, para verificar la experiencia de usuario para personas con discapacidad visual. La prueba incluyó navegación por voz, lectura de elementos interactivos y validación de etiquetas.
 
 [Demo Aplicación con Talkback](https://uniandes-my.sharepoint.com/:v:/g/personal/m_diaza2_uniandes_edu_co/EbJAgAa8QrNIkv5R7Btc_ZABPSzyl6HhTH8LRecKNc9OnQ?e=BTRbxJ)
 
-## Resultados del Code Inspector - Accesibilidad
+## Code Inspector - Accesibilidad
 
 Se utilizó el Code Inspector de Android Studio para identificar advertencias y errores de accesibilidad directamente en el código. Esta herramienta ayuda a detectar problemas estructurales como la falta de contentDescription, bajo contraste de color o estructuras semánticas incorrectas.
 
 <img width="631" alt="image" src="https://github.com/user-attachments/assets/1e47d178-5ced-45ea-98b8-621b70602d13" />
+
+Al realizar este análisis se hicieron las correcciones que eran sugeridas por el inspector, principalmente correcciones en el content description de varias imagenes. Las mejoras se han registrado en la siguiente rama: `feature/code-inspector-improvements`
+
+<img width="564" alt="image" src="https://github.com/user-attachments/assets/04255e7c-8cdb-4906-ae82-945f06a6b5e7" />
+
+Y como se puede visualizar ya no salen sugerencias en la sección de Accesibility
 
 # Bitácora Semana 7
 
