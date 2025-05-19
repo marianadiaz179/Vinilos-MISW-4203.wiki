@@ -1,3 +1,7 @@
+# Estrategia de Pruebas
+
+[Estrategia de Pruebas Vinilos - Sprint 3.pdf](https://github.com/user-attachments/files/20275824/Estrategia.de.Pruebas.Vinilos.-.Sprint.3.pdf)
+
 # Accesibilidad
 
 La accesibilidad es un aspecto fundamental en el desarrollo de aplicaciones móviles, ya que garantiza que todos los usuarios, incluidas personas con discapacidades, puedan interactuar con la aplicación de manera efectiva. A continuación se presentan los resultados de distintas pruebas realizadas para evaluar el cumplimiento de buenas prácticas de accesibilidad en la aplicación.
