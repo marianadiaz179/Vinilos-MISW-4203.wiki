@@ -8,6 +8,20 @@
 
 [Estrategia de Pruebas Vinilos - Sprint 3.pdf](https://github.com/user-attachments/files/20275824/Estrategia.de.Pruebas.Vinilos.-.Sprint.3.pdf)
 
+# Pruebas de Reconocimiento
+
+## Monkey Testing
+
+Se llevaron a cabo pruebas de reconocimiento utilizando Monkey Testing desde Android Studio, ejecutando simulaciones con 1,000 y 10,000 eventos para evaluar el comportamiento de la aplicación ante interacciones aleatorias.
+
+Los resultados se encuentran registrados en los archivos correspondientes. En las pruebas con 1,000 eventos no se presentaron errores, lo que indica un comportamiento estable bajo carga moderada. Sin embargo, al incrementar a 10,000 eventos se identificaron fallos relacionados con la navegación, específicamente intentos de acceder a destinos no válidos desde ciertos fragmentos.
+
+Estos hallazgos evidencian oportunidades claras de mejora en la gestión de la navegación dentro de la aplicación, especialmente en escenarios de uso intensivo o inesperado.
+
+* [monkey_log_1000.txt](https://github.com/user-attachments/files/20428642/monkey_log_1000.txt)
+* [monkey_log_10000.txt](https://github.com/user-attachments/files/20428643/monkey_log_10000.txt)
+
+
 # Accesibilidad
 
 La accesibilidad es un aspecto fundamental en el desarrollo de aplicaciones móviles, ya que garantiza que todos los usuarios, incluidas personas con discapacidades, puedan interactuar con la aplicación de manera efectiva. A continuación se presentan los resultados de distintas pruebas realizadas para evaluar el cumplimiento de buenas prácticas de accesibilidad en la aplicación.
