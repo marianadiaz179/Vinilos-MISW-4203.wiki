@@ -8,7 +8,7 @@
 
 [Estrategia de Pruebas Vinilos - Sprint 3.pdf](https://github.com/user-attachments/files/20275824/Estrategia.de.Pruebas.Vinilos.-.Sprint.3.pdf)
 
-# Pruebas
+# Resultados de Pruebas
 
 ## Espresso Testing
 
