@@ -229,3 +229,12 @@ Posteriormente, se dio inicio al trabajo específico sobre la accesibilidad de l
 
 A partir de los hallazgos identificados durante esta fase de evaluación, se comenzó a trabajar en una serie de mejoras dirigidas a resolver los problemas detectados. Estas incluyen ajustes en la estructura del layout, etiquetado de componentes, mejoras en el contraste de colores y una navegación más fluida.
 
+# Bitácora Semana 8
+
+Durante la octava semana se atendió la retroalimentación recibida, enfocándose en mejorar los aspectos de accesibilidad previamente evaluados. Se realizaron ajustes adicionales basados en las recomendaciones detectadas, con el fin de seguir avanzando hacia una experiencia de usuario más inclusiva.
+
+En paralelo, se complementó la wiki del proyecto con los elementos de documentación que estaban pendientes, asegurando una trazabilidad clara del desarrollo y del proceso de pruebas. También se incluyeron aclaraciones respecto al alcance de la entrega final, contextualizando las decisiones tomadas en función del número de integrantes del equipo.
+
+Como parte de la estrategia de validación, se incorporaron nuevas pruebas automáticas mediante Firebase Test Lab y pruebas de reconocimiento utilizando Monkey Testing, lo cual permitió detectar comportamientos inesperados y garantizar mayor robustez del sistema.
+
+Finalmente, se desplegó el backend del sistema en una instancia EC2 para habilitar pruebas en dispositivos físicos, verificando que la aplicación cumpliera con todos los requisitos funcionales antes de su entrega final.
