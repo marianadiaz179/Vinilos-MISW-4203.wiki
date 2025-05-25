@@ -8,7 +8,15 @@
 
 [Estrategia de Pruebas Vinilos - Sprint 3.pdf](https://github.com/user-attachments/files/20275824/Estrategia.de.Pruebas.Vinilos.-.Sprint.3.pdf)
 
-# Pruebas de Reconocimiento
+# Pruebas
+
+## Espresso Testing
+
+Para este Sprint no se agregaron más HUs debido a que el alcance para una persona es de dos HUs, a continuación se encuentra la evidencia de los resultados de las pruebas para [HU001](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166272&issue=PabloArrietaL%7CVinilos-MISW-4203%7C1) y [HU002](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166283&issue=PabloArrietaL%7CVinilos-MISW-4203%7C2)
+
+<img width="1512" alt="image" src="https://github.com/user-attachments/assets/fb2f82eb-086e-482f-9813-6135d1ade865" />
+
+<img width="1468" alt="image" src="https://github.com/user-attachments/assets/213bd7bc-e6b3-43ce-85ea-c019c516b896" />
 
 ## Monkey Testing
 
