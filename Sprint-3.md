@@ -29,6 +29,15 @@ Estos hallazgos evidencian oportunidades claras de mejora en la gestión de la n
 * [monkey_log_1000.txt](https://github.com/user-attachments/files/20428642/monkey_log_1000.txt)
 * [monkey_log_10000.txt](https://github.com/user-attachments/files/20428643/monkey_log_10000.txt)
 
+## Firebase Test Lab
+
+Se realizaron pruebas automatizadas en Firebase Test Lab para validar el funcionamiento de la aplicación en distintos dispositivos y versiones de Android. Estas pruebas permitieron detectar errores de sistema, problemas de conectividad (como el uso de tráfico HTTP no permitido), y fallos de rendimiento.
+
+<img width="1192" alt="image" src="https://github.com/user-attachments/assets/54ef9d19-7c25-4063-83c9-ee61d474f56b" />
+
+<img width="1177" alt="image" src="https://github.com/user-attachments/assets/1c976eff-67bc-4a31-ba0c-81ae41a15d45" />
+
+<img width="1184" alt="image" src="https://github.com/user-attachments/assets/3c39100a-5db6-4669-902c-d000331bb879" />
 
 # Accesibilidad
 
